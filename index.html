@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f8f8f5">
+<meta name="description" content="Як Мебель — современная мебель на заказ по индивидуальным размерам. Кухни, шкафы, гостиные и прихожие.">
+<title>Як Мебель — мебель для вашей жизни</title><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+</head>
+<body>
+<header class="header" id="top"><div class="shell header-inner">
+<a class="brand" href="#top" aria-label="Як Мебель — на главную"><span class="brand-icon" aria-hidden="true">ЯК<span></span></span><span class="brand-name">МЕБЕЛЬ<small>МЕБЕЛЬНЫЙ ЗАВОД</small></span></a>
+<nav id="nav" aria-label="Основная навигация"><a href="#catalog">Каталог</a><a href="#production">Производство</a><a href="#approach">Как работаем</a><a href="#faq">Вопросы</a></nav>
+<a href="#request" class="button button-dark header-cta">Рассчитать проект</a>
+<button class="menu-button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+</div></header>
+<main>
+<section class="hero shell" aria-labelledby="hero-title">
+<div class="hero-media"><img src="assets/modern-hero.webp" alt="Светлый современный интерьер с кухней на заказ и уютной гостиной" width="1536" height="1024" fetchpriority="high"></div>
+<div class="hero-scrim"></div>
+<div class="hero-content">
+<p class="hero-eyebrow">Мебель на заказ · Як Мебель</p>
+<h1 id="hero-title">Мебель для<br>вашей жизни.</h1>
+<p class="hero-description">Современный дизайн, продуманные детали и индивидуальные размеры. Создайте дом, в который хочется возвращаться.</p>
+<div class="hero-actions"><a class="button button-light" href="#request">Обсудить проект</a><a class="button button-glass" href="#catalog">Выбрать мебель</a></div>
+</div>
+<a class="hero-index" href="#catalog" aria-label="Перейти к каталогу"><span class="scroll-line"></span>Листайте ниже</a>
+</section>
+<section class="value-strip shell reveal" aria-label="Наш подход к мебели"><div><span class="value-icon icon-size" aria-hidden="true"></span><strong>Точно по размерам</strong><p>Для вашего пространства</p></div><div><span class="value-icon icon-style" aria-hidden="true"></span><strong>Стиль на выбор</strong><p>От минимализма до тёплой классики</p></div><div><span class="value-icon icon-details" aria-hidden="true"></span><strong>Продуманные детали</strong><p>Комфорт на каждый день</p></div></section>
+<section class="catalog section shell" id="catalog">
+<div class="section-top reveal"><div><p class="eyebrow">Коллекции интерьеров</p><h2>Под любой характер.</h2></div><p class="section-description">Выберите мебель, которая подходит вашему пространству. Настройте внешний вид, материалы и наполнение под себя.</p></div>
+<div class="catalog-toolbar reveal"><div class="style-controls" role="group" aria-label="Стиль мебели"><button class="style-button active" type="button" aria-pressed="true" data-style="modern"><span class="style-sample modern"></span>Светлый минимализм</button><button class="style-button" type="button" aria-pressed="false" data-style="wood"><span class="style-sample wood"></span>Натуральное дерево</button></div><span id="style-description" aria-live="polite">Лёгкие оттенки, природные акценты</span></div>
+<div class="catalog-grid">
+<article class="product reveal" data-product="kitchen"><button class="product-image" data-category="Кухня" aria-label="Обсудить проект кухни"><img src="assets/modern-kitchen.webp" alt="Светлая кухня с фасадами из белого и натурального дерева" loading="eager" width="768" height="512"></button><div class="product-info"><div><h3>Кухни</h3><p>Удобное место для жизни и общения.</p></div><button class="product-cta" data-category="Кухня" aria-label="Выбрать кухню">+</button></div></article>
+<article class="product reveal" data-product="wardrobe"><button class="product-image" data-category="Шкаф или гардеробная" aria-label="Обсудить проект гардеробной"><img src="assets/modern-wardrobe.webp" alt="Встроенный шкаф из светлого дерева и шалфейно-зелёных фасадов" loading="eager" width="768" height="512"></button><div class="product-info"><div><h3>Шкафы и гардеробные</h3><p>Больше места для важного.</p></div><button class="product-cta" data-category="Шкаф или гардеробная" aria-label="Выбрать шкаф или гардеробную">+</button></div></article>
+<article class="product reveal" data-product="living"><button class="product-image" data-category="Гостиная" aria-label="Обсудить проект гостиной"><img src="assets/modern-living.webp" alt="Уютная современная гостиная с деревянным стеллажом и ТВ-зоной" loading="lazy" width="768" height="512"></button><div class="product-info"><div><h3>Гостиные</h3><p>Для отдыха и времени вместе.</p></div><button class="product-cta" data-category="Гостиная" aria-label="Выбрать гостиную">+</button></div></article>
+<article class="product reveal" data-product="hall"><button class="product-image" data-category="Прихожая" aria-label="Обсудить проект прихожей"><img src="assets/modern-hall.webp" alt="Прихожая с современным серо-голубым шкафом и деревянной скамьёй" loading="lazy" width="768" height="512"></button><div class="product-info"><div><h3>Прихожие</h3><p>Порядок с первого шага домой.</p></div><button class="product-cta" data-category="Прихожая" aria-label="Выбрать прихожую">+</button></div></article>
+</div><p class="image-disclaimer">Изображения — визуализации возможных интерьерных решений.</p></section>
+<section class="production" id="production"><div class="shell production-inner">
+<div class="section-top reveal"><div><p class="eyebrow">Производство Як Мебель</p><h2>Мебель начинается здесь.</h2></div><p class="section-description">От материалов и раскроя до готовых деталей — посмотрите, как может выглядеть современное мебельное производство.</p></div>
+<div class="factory-grid">
+<figure class="factory-card factory-main reveal"><div class="factory-image"><img src="assets/factory.webp" alt="Архитектурная концепция здания завода Як Мебель с графитовым фасадом, стеклянным входом и зоной загрузки" loading="lazy" width="1536" height="1024"><span class="photo-tag">Концепция здания</span></div><figcaption><h3>Завод «Як Мебель»</h3><p>Современная архитектура: производственный корпус, входная зона и логистика.</p></figcaption></figure>
+<figure class="factory-card factory-secondary reveal"><div class="factory-image"><img src="assets/workshop.webp" alt="Визуализация светлого мебельного производственного цеха с оборудованием, плитами и рабочими зонами" loading="lazy" width="1536" height="1024"><span class="photo-tag">Концепция цеха</span></div><figcaption><h3>Внутри производства</h3><p>Пример организации пространства для обработки материалов и сборки мебели.</p></figcaption></figure>
+</div>
+<p class="factory-note">Визуализации созданы для сайта. Архитектура, оборудование и планировка показаны как концепция, а не фотографии реального завода.</p>
+</div></section>
+<section class="section shell approach" id="approach">
+<div class="section-top reveal"><div><p class="eyebrow">Как заказать</p><h2>От мечты к мебели.</h2></div><p class="section-description">Четыре понятных шага к вашему интерьеру.</p></div>
+<div class="steps">
+<article class="step reveal"><span class="step-number">01</span><h3>Обсуждение</h3><p>Расскажите о комнате, пожеланиях, стиле и предполагаемом бюджете.</p></article>
+<article class="step reveal"><span class="step-number">02</span><h3>Проектирование</h3><p>Планируем конструкцию, цвет, материалы и внутреннее наполнение.</p></article>
+<article class="step reveal"><span class="step-number">03</span><h3>Согласование</h3><p>Уточняем размеры, детали проекта и стоимость до изготовления.</p></article>
+<article class="step reveal"><span class="step-number">04</span><h3>Изготовление</h3><p>Переходим к созданию мебели по согласованному проекту.</p></article>
+</div><a class="button button-dark approach-cta reveal" href="#request">Начать свой проект</a>
+</section>
+<section class="faq section shell" id="faq"><div class="reveal"><p class="eyebrow">Полезно знать</p><h2>Частые<br>вопросы.</h2><p>Основное о мебели на заказ.</p></div><div class="faq-list reveal">
+<details><summary>От чего зависит стоимость мебели?<span>+</span></summary><p>От размеров, сложности конструкции, выбранных материалов, фурнитуры и внутреннего наполнения. Итоговая стоимость определяется после обсуждения проекта.</p></details>
+<details><summary>Можно ли изготовить мебель по моим размерам?<span>+</span></summary><p>Да, мебель на заказ проектируется с учётом особенностей вашего помещения. В заявке можно указать примерные размеры и описать расположение мебели.</p></details>
+<details><summary>Что делать, если пока нет готового проекта?<span>+</span></summary><p>Достаточно рассказать, какая мебель вам нужна, показать понравившиеся идеи или описать желаемый стиль. Это поможет начать обсуждение.</p></details>
+<details><summary>Можно ли выбрать цвет и материалы самостоятельно?<span>+</span></summary><p>Ваши пожелания по фактурам, оттенкам и материалам учитываются при составлении проекта. Конкретные варианты и доступность уточняются при согласовании.</p></details>
+</div></section>
+<section class="request shell" id="request"><div class="request-inner">
+<div class="request-intro"><div class="request-bg"><img src="assets/hero.webp" alt="" loading="lazy" width="1536" height="1024"></div><div class="request-copy reveal"><p class="eyebrow">Ваш будущий интерьер</p><h2>Начнём с<br>вашей идеи.</h2><p>Расскажите, о какой мебели вы мечтаете. Подготовьте описание проекта для обсуждения с мебельным заводом.</p></div></div>
+<form class="project-form reveal" id="project-form"><h3>Заявка на расчёт</h3><div class="form-grid">
+<label>Как к вам обращаться<input name="name" autocomplete="given-name" placeholder="Ваше имя" required maxlength="100"></label>
+<label>Что нужно изготовить<select name="category" id="category" required><option value="" disabled selected>Выберите мебель</option><option>Кухня</option><option>Шкаф или гардеробная</option><option>Гостиная</option><option>Прихожая</option><option>Другое</option></select></label>
+<label class="wide">Предпочтительный стиль<select name="style" id="project-style"><option value="">Пока не определились</option><option>Светлый минимализм</option><option>Натуральное дерево</option><option>Другой стиль</option></select></label>
+<label class="wide">Пожелания к проекту<textarea name="details" rows="4" placeholder="Размеры, цвет, стиль, материалы, особенности помещения…" maxlength="2000"></textarea></label>
+</div><button type="submit" class="button button-dark full">Подготовить заявку</button><p class="form-note">Заявка формируется на вашем устройстве. После заполнения её можно скопировать или скачать для обсуждения с заводом.</p>
+<div id="result" class="result" hidden aria-live="polite"><h4>Заявка готова!</h4><p>Скопируйте или скачайте подготовленное описание.</p><pre id="result-text"></pre><div class="result-actions"><button type="button" class="button button-outline" id="copy">Копировать</button><button type="button" class="button button-outline" id="download">Скачать TXT</button></div><p id="copy-status" role="status"></p></div>
+</form></div></section>
+</main><footer class="footer"><div class="shell footer-inner"><a class="brand" href="#top" aria-label="Як Мебель — на главную"><span class="brand-icon" aria-hidden="true">ЯК<span></span></span><span class="brand-name">МЕБЕЛЬ<small>МЕБЕЛЬНЫЙ ЗАВОД</small></span></a><p>Мебель по индивидуальным размерам</p><a href="#top">Наверх</a><span>© Як Мебель</span></div></footer>
+</body></html>
